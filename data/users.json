@@ -1,0 +1,24 @@
+[
+  {
+    "id": "usr-admin-1",
+    "name": "Studio Administrator",
+    "email": "admin@formfloor.com",
+    "role": "admin",
+    "phone": "01815-407521",
+    "address": "FormFloor HQ, Dhaka, Bangladesh",
+    "createdAt": "2026-11-12T10:30:03.788Z",
+    "salt": "2a2e42f3e536f01f6a3aa41a0cb79f24",
+    "passwordHash": "88e3db82fed0906e711d929956708a80e5d84b03192a966a96fd8460e206d2155f2c699b9d7d603a9bff304394285117149ab7255a124548498543a588d74af0"
+  },
+  {
+    "id": "usr-cust-1",
+    "name": "Tanvir Ahmed",
+    "email": "customer@example.com",
+    "role": "user",
+    "phone": "01712-345678",
+    "address": "House 14, Road 7, Banani, Dhaka",
+    "createdAt": "2026-11-12T10:30:03.789Z",
+    "salt": "fbdf17e9cd02d366648eec0dc1bae519",
+    "passwordHash": "f16722bbd49dc8fb2ee4ae70afea88ea6d5ebf7382cb01c75ca6042acfd587c1ee069f14b9739d384ac7d1926a5c4c11c504534d92d69d416a7616b31f830aea"
+  }
+]
